@@ -91,7 +91,6 @@ class Ps_Searchbar extends Module implements WidgetInterface
             'search_controller_url' => $this->context->link->getPageLink('search', null, null, null, false, null, true),
         ];
 
-        /** @var array $templateVars */
         $templateVars = $this->context->smarty->getTemplateVars();
         if (is_array($templateVars) && !array_key_exists('search_string', $templateVars)) {
             $widgetVariables['search_string'] = '';

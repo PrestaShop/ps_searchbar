@@ -1,7 +1,7 @@
 /* global $ */
 $(document).ready(function () {
     var $searchWidget = $('#search_widget');
-    var $searchBox    = $searchWidget.find('input[type=text]');
+    var $searchBox    = $searchWidget.find('input[name=s]');
     var searchURL     = $searchWidget.attr('data-search-controller-url');
     var $clearButton  = $searchWidget.find('i.clear');
 
